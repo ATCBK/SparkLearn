@@ -1,0 +1,12 @@
+# Render Blueprint（基础设施即代码）配置：用于部署 SparkLearn 官网
+# 说明：文件放在仓库根目录并重命名为 render.yaml 时，Render 会自动识别；
+#       在 Render 控制台手动创建 Web Service 并选择 Docker Runtime 时无需此文件。
+services:
+  - type: web
+    name: sparklearn-landing
+    runtime: docker
+    plan: starter
+    rootDir: finwise-landing-page
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
