@@ -1,6 +1,6 @@
 export const siteDetails = {
     siteName: 'SparkLearn',
-    siteUrl: 'https://sparklearn.example.com/',
+    siteUrl: 'https://sparklearn-landing.onrender.com/',
     metadata: {
         title: 'SparkLearn - AI 个性化学习平台',
         description: 'SparkLearn AI 个性化学习平台，聚焦学习画像、智能路径、内容生成与成果复盘。',
