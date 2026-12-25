@@ -1,0 +1,10 @@
+# SparkLearn 官网 Render Blueprint 配置（放在 deploy/landing-page-render 分支根目录 render.yaml，Render 会自动识别）
+services:
+  - type: web
+    name: sparklearn-landing
+    runtime: docker
+    plan: free
+    rootDir: finwise-landing-page
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
