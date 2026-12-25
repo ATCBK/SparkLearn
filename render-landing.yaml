@@ -5,7 +5,7 @@ services:
   - type: web
     name: sparklearn-landing
     runtime: docker
-    plan: starter
+    plan: free
     rootDir: finwise-landing-page
     dockerfilePath: ./Dockerfile
     healthCheckPath: /
